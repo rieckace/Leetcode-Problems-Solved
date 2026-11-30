@@ -24,7 +24,7 @@ A structured collection of my LeetCode solutions in C++, organized by Data Struc
 
 | # | Problem | Difficulty | Approach | Solution |
 |---|---|---|---|---|
-| — | *Coming soon* | — | — | — |
+| 49 | [Group Anagrams](https://leetcode.com/problems/group-anagrams/) | Medium | Sorting + Hash Map | [C++ Write-up](./Strings/49-Group-Anagrams.md) |
 
 ---
 
