@@ -5,6 +5,7 @@ A structured collection of my LeetCode solutions in C++, organized by Data Struc
 ## Topics
 - [Arrays & Hashing](#arrays--hashing)
 - [Strings](#strings)
+- [Math & Bit Manipulation](#math--bit-manipulation)
 - [Searching & Binary Search](#searching--binary-search)
 - [Trees](#trees)
 - [Graphs](#graphs)
