@@ -18,6 +18,7 @@ A structured collection of my LeetCode solutions in C++, organized by Data Struc
 |---|---|---|---|---|
 | 560 | [Subarray Sum Equals K](https://leetcode.com/problems/subarray-sum-equals-k/) | Medium | Prefix Sum + Hash Map | [C++ Write-up](./Arrays-and-Hashing/560-Subarray-Sum-Equals-K.md) |
 
+
 ---
 
 ## Strings
@@ -27,6 +28,13 @@ A structured collection of my LeetCode solutions in C++, organized by Data Struc
 | 49 | [Group Anagrams](https://leetcode.com/problems/group-anagrams/) | Medium | Sorting + Hash Map | [C++ Write-up](./Strings/49-Group-Anagrams.md) |
 
 ---
+## Math & Bit Manipulation
+
+| # | Problem | Difficulty | Approach | Solution |
+| --- | --- | --- | --- | --- |
+| 231 | [Power of Two](https://leetcode.com/problems/power-of-two/) | Easy | Iterative Division / Bit Manipulation | [C++ Write-up](./Math-and-Bit-Manipulation/231-power-of-two.md) |
+| 326 | [Power of Three](https://leetcode.com/problems/power-of-three/) | Easy | Iterative Division / Math Divisibility | [C++ Write-up](./Math-and-Bit-Manipulation/326-power-of-three.md) |
+
 
 ## Searching & Binary Search
 
