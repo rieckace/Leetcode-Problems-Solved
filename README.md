@@ -34,6 +34,7 @@ A structured collection of my LeetCode solutions in C++, organized by Data Struc
 | --- | --- | --- | --- | --- |
 | 231 | [Power of Two](https://leetcode.com/problems/power-of-two/) | Easy | Iterative Division / Bit Manipulation | [C++ Write-up](./Math-and-Bit-Manipulation/231-power-of-two.md) |
 | 326 | [Power of Three](https://leetcode.com/problems/power-of-three/) | Easy | Iterative Division / Math Divisibility | [C++ Write-up](./Math-and-Bit-Manipulation/326-power-of-three.md) |
+| 342 | [Power of Four](https://leetcode.com/problems/power-of-four/) | Easy | Iterative Division / Bit Manipulation | [C++ Write-up](./Math-and-Bit-Manipulation/342-power-of-four.md) |
 
 
 ## Searching & Binary Search
