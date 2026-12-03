@@ -59,6 +59,7 @@ A structured collection of my LeetCode solutions in C++, organized by Data Struc
 | # | Problem | Difficulty | Approach | Solution |
 |---|---|---|---|---|
 | 200 | [Number of Islands](https://leetcode.com/problems/number-of-islands/) | Medium | Matrix DFS (Connected Components) | [C++ Write-up](./Graphs/200-Number-of-Islands.md) |
+| 695 | [Max Area of Island](https://leetcode.com/problems/max-area-of-island/) | Medium | Matrix DFS (Connected Component Area) | [C++ Write-up](./Graphs/695-Max-Area-of-Island.md) |
 
 ---
 
