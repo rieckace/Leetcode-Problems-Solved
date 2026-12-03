@@ -58,7 +58,7 @@ A structured collection of my LeetCode solutions in C++, organized by Data Struc
 
 | # | Problem | Difficulty | Approach | Solution |
 |---|---|---|---|---|
-| — | *Coming soon* | — | — | — |
+| 200 | [Number of Islands](https://leetcode.com/problems/number-of-islands/) | Medium | Matrix DFS (Connected Components) | [C++ Write-up](./Graphs/200-Number-of-Islands.md) |
 
 ---
 
