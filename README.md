@@ -6,6 +6,7 @@ A structured collection of my LeetCode solutions in C++, organized by Data Struc
 - [Arrays & Hashing](#arrays--hashing)
 - [Strings](#strings)
 - [Math & Bit Manipulation](#math--bit-manipulation)
+- [Linked List](#linked-list)
 - [Searching & Binary Search](#searching--binary-search)
 - [Trees](#trees)
 - [Graphs](#graphs)
@@ -36,6 +37,14 @@ A structured collection of my LeetCode solutions in C++, organized by Data Struc
 | 231 | [Power of Two](https://leetcode.com/problems/power-of-two/) | Easy | Iterative Division / Bit Manipulation | [C++ Write-up](./Math-and-Bit-Manipulation/231-power-of-two.md) |
 | 326 | [Power of Three](https://leetcode.com/problems/power-of-three/) | Easy | Iterative Division / Math Divisibility | [C++ Write-up](./Math-and-Bit-Manipulation/326-power-of-three.md) |
 | 342 | [Power of Four](https://leetcode.com/problems/power-of-four/) | Easy | Iterative Division / Bit Manipulation | [C++ Write-up](./Math-and-Bit-Manipulation/342-power-of-four.md) |
+
+---
+
+## Linked List
+
+| # | Problem | Difficulty | Approach | Solution |
+|---|---|---|---|---|
+| 206 | [Reverse Linked List](https://leetcode.com/problems/reverse-linked-list/) | Easy | Iterative Three-Pointer Reversal | [C++ Write-up](./Linked-List/206-Reverse-Linked-List.md) |
 
 
 ## Searching & Binary Search
